@@ -5,7 +5,7 @@
 Minimal finite-difference code for the two-dimensional Malthusian Toner-Tu model, accompanying the paper
 
 > K. Adachi, N. Chikami, M. Ikeda, and K. Taniguchi,
-> *Global existence and asymptotic stability of the ordered state for the Malthusian Toner-Tu model* (in preparation).
+> *Global existence and asymptotic stability of the ordered state for the Malthusian Toner-Tu model*.
 
 The code integrates the perturbation of the uniformly ordered state on a periodic box,
 with the same discretization as the numerical section of the paper, and produces a GIF movie of the two components
